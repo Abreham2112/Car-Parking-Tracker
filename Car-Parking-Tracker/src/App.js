@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-
+import './App.css'
 function App() {
   const [targa, setTarga] = useState("");
   const [cars, setCars] = useState([]);
@@ -40,7 +40,8 @@ function App() {
   };
 
   return (
-    <div style={styles.container}>
+    <div class="container" style={styles.container}>
+      <h4>The Car Parking Tracker is a simple and efficient web application designed to help parking lot managers and Parking Workers track vehicles in real time and can calculate the parking fee.</h4>
       <h1 style={styles.title}>🚗 Car Parking Tracker</h1>
 
       {/* Input Section */}
@@ -55,7 +56,7 @@ function App() {
           }}
           style={styles.input}
         />
-        <button onClick={addCar} style={styles.button}>
+        <button onClick={addCar} >
           Park Car
         </button>
       </div>
